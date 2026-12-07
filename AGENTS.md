@@ -25,6 +25,7 @@
 ## Redakční pravidla blogu
 
 - Blog je o `HAIFA` a `NEO_HEF`; tón má být věcný, profesionální a srozumitelný pro laickou i odbornou veřejnost.
+- Při pojmenování modulů vždy uváděj jejich zkratku, včetně titulků, nadpisů a perexů. Při prvním uvedení v textu vysvětli název ve formátu `MAT (matrika)`, `ROB (registr obyvatel)` apod.; dále stačí samotná zkratka. Nepoužívej samotný název modulu bez zkratky.
 - U týdenních článků počítej týdny podle života projektu, ne podle ISO kalendáře: `2026-W11 = Týden první`, `2026-W12 = Týden druhý` atd.
 - Každý týdenní článek má nahoře blok `Shrnutí pro netechnické čtenáře`.
 - Pak teprve následuje věcná část typu `Co se stalo`.
